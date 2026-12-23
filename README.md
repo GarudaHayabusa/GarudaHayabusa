@@ -1,4 +1,4 @@
-Hello, fellow wanderer. 🌌
+ **<h2 align="center">Hello, fellow wanderer. 🌌</h2>** 
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=62D9E8&center=true&vCenter=true&width=650&lines=Exploring+the+past.;Imagining+the+future.;Getting+lost+in+everything+in+between." alt="Typing SVG" />
@@ -58,7 +58,7 @@ A few things I've been tinkering with:
 </p>
 
 <p align="center">
-<b><i>~ And no, I didn't just ask AI to make this. I actually put some thought into it. :P ~</i>i></b>
+<b><i>~ And no, I didn't just ask AI to make this. I actually put some thought into it. :P ~</i></b>
 </p>
 
 <p align="center">
